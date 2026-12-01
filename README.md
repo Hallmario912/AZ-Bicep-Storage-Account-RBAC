@@ -23,6 +23,9 @@ The first What-If run showed no changes, and the saved file being read had no re
 ## Test
 
 1. **Before.** I opened `reports` in the Azure portal using my Microsoft Entra account. I could see the container, but Azure denied the request to list its files.
+
+   ![Azure portal denied the Entra request to list files in reports](Screenshot%202026-12-01%20140501.png)
+
 2. **Fix.** In **reports → Access control (IAM)**, I assigned my lab account **Storage Blob Data Contributor** at the container scope.
 3. **After.** I uploaded `sample-report.txt` through the portal, verifying that my account had write access to the private container.
 
